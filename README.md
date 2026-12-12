@@ -6,13 +6,13 @@
 
 **A modern, animated crosshair that puts everything that decides a shot on the aim point: reload, chance to penetrate, aim state, and how your damage rolled.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v0.9.0/NextGenReticle-0.9.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v0.9.0/vaguedustin.nextgenreticle_0.9.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v0.10.0/NextGenReticle-0.10.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v0.10.0/vaguedustin.nextgenreticle_0.10.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-Version 0.9.0 · World of Tanks 2.4.2.1 · three styles · settings in Aslain's Mod Menu · free
+Version 0.10.0 · World of Tanks 2.4.2.1 · three styles · settings in Aslain's Mod Menu · free
 
-0.9.0 is the first public version. Tell me what breaks.
+0.10.0 is brand new. Tell me what breaks.
 
 </div>
 
@@ -36,11 +36,19 @@ Pick one on the settings page. Halo is the default.
 
 | Style | How it reads |
 |---|---|
-| **Halo** | The aiming circle is the reload meter. It empties when you fire and sweeps back clockwise. Four notches click in when you are fully aimed. |
+| **Halo** | The aiming circle is the reload meter. It empties when you fire and sweeps back clockwise. Four notches click in when you are fully aimed, and turn into an X while you reload. |
 | **Bracket** | Four ticks, and the gap between them is your dispersion. They turn into an X while you reload and snap back to a plus when the shell is in. A short arc underneath carries the reload. |
 | **Gauge** | The full instrument: a reload arc on the left, your own hit points on the right, distance above, and the circle dashed until you are fully aimed, with the seconds left to aim beside it. |
 
 ---
+
+## New in 0.10.0
+
+- **The Esc menu button sits under Back to Battle.** In 0.9.0 it covered Back to Battle in live battles. It now has its own place for live battles and for replays, the same at every resolution and interface scale.
+- **Halo turns while you reload.** The four marks on its circle turn into an X and snap back to a plus when the shell is in, as Bracket's ticks do.
+- **Five more camera aim marks:** cross and dot, circle, chevron, corners and T shape, beside cross, dot and off.
+- **The shot line** (off by default). A line straight up from the camera aim point, like the one on the game's own crosshair: line it up with the hit indicator and fire back blind. Its length, distance, thickness and opacity are settings. It stays with your camera, never the gun.
+- **The colour picker is clear of the preview.** The preview no longer sits over the picker's OK and Cancel buttons in the Mod Menu.
 
 ## New in 0.9.0
 
@@ -80,9 +88,17 @@ The circle is the true dispersion the game computes, with no minimum and no maxi
 
 ### Where is my gun going?
 
-The reticle sits where the shell will go. A small mark sits where your camera is aiming, which is where the gun will end up. While the turret turns they are apart; when the gun arrives they read as one crosshair. The mark dims while the gun is still travelling and pulses once when it gets there. It can be a cross, a dot or nothing, with an optional faint line between the two.
+The reticle sits where the shell will go. A small mark sits where your camera is aiming, which is where the gun will end up. While the turret turns they are apart; when the gun arrives they read as one crosshair. The mark dims while the gun is still travelling and pulses once when it gets there. Pick from seven designs or none, with an optional faint line between the two.
 
 <img src="art/features/cammark.jpg" alt="The camera aim mark as a cross, a dot, or off, with the gun circle still travelling toward it" width="100%">
+
+<img src="art/features/cammark-all.png" alt="The eight choices for the camera aim mark: cross, dot, off, cross and dot, circle, chevron, corners and T shape" width="70%">
+
+### Where did that shot come from?
+
+Turn on the shot line and a line rises from the camera aim point. Turn until it meets the game's hit indicator, and you are facing whoever shot you.
+
+<img src="art/features/shotline.png" alt="The reticle without the shot line, and with it: a line rising straight up from the centre" width="50%">
 
 ---
 
@@ -116,7 +132,7 @@ NGX adds one page to **Aslain's Mod Menu** (it comes with Aslain's modpack). The
 
 | Tab | What you can change |
 |---|---|
-| **Style** | Halo, Bracket or Gauge. Switch style key. Size from 50 to 200%, line weight, opacity, and a dark edge that keeps the reticle readable against bright sky. The camera aim mark (cross, dot or off), the line to the gun while it turns, and the button in the Esc menu. |
+| **Style** | Halo, Bracket or Gauge. Switch style key. Size from 50 to 200%, line weight, opacity, and a dark edge that keeps the reticle readable against bright sky. The camera aim mark (eight choices), the line to the gun while it turns, the shot line with its length, distance, thickness and opacity, and the button in the Esc menu. |
 | **Readouts** | Colour by penetration. The readout: chance, armor, both or nothing. Reload seconds and their decimals. The fully aimed cue and the seconds to aim. Gauge's hit points arc and distance. |
 | **Colours** | Neutral, penetrates, maybe, no penetration, ricochet, low damage roll, high damage roll. Colours you have not changed follow the game's colour-blind setting. |
 | **Motion** | Full or reduced motion. The ready pulse. Shot feedback: animated, classic or off. The damage number, its size (50 to 300%), how long it stays (1 to 5 seconds), and the roll colour. |
@@ -134,7 +150,7 @@ The switch at the top of the page turns the whole mod off and gives you the game
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenReticle-0.9.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v0.9.0/NextGenReticle-0.9.0-Setup.exe) and run it.
+2. Download [`NextGenReticle-0.10.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v0.10.0/NextGenReticle-0.10.0-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 
 The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
@@ -142,7 +158,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenreticle_0.9.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v0.9.0/vaguedustin.nextgenreticle_0.9.0.wotmod).
+2. Download [`vaguedustin.nextgenreticle_0.10.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v0.10.0/vaguedustin.nextgenreticle_0.10.0.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
@@ -155,7 +171,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.nextgenreticle_0.9.0.wotmod
+      vaguedustin.nextgenreticle_0.10.0.wotmod
 ```
 
 > [!IMPORTANT]
