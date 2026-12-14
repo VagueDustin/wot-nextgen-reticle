@@ -6,13 +6,13 @@
 
 **A modern, animated crosshair that puts everything that decides a shot on the aim point: reload, chance to penetrate, aim state, and how your damage rolled.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.0.0/NextGenReticle-1.0.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.0.0/vaguedustin.nextgenreticle_1.0.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.1.0/NextGenReticle-1.1.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.1.0/vaguedustin.nextgenreticle_1.1.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-Version 1.0.0 · World of Tanks 2.4.2.1 · three styles · settings in Aslain's Mod Menu · free
+Version 1.1.0 · World of Tanks 2.4.2.1 · three styles · settings in Aslain's Mod Menu · free
 
-1.0.0 is the first official release. Found a problem? Tell me.
+1.1.0 brings special guns: twin guns, double-barrelled guns and 25 more gun mechanics get their own reticle. Found a problem? Tell me.
 
 </div>
 
@@ -42,6 +42,13 @@ Pick one on the settings page. Halo is the default.
 
 ---
 
+## New in 1.1.0
+
+- **Special guns get their own reticle.** Twin guns like the FV226 Contradictious, the dual guns, and 25 more gun mechanics, from the Victorious's Combat Throttle to the Object 432U's heat shot, siege mode and the autoloader boost. Each has its own animation. See [Special guns](#special-guns). With these, artillery is the only class NGX hands back to the game.
+- **The battle panel opens with a key.** The Esc menu button is gone: it bugged out too often. Press **O** in battle to show or hide the panel, and hold Ctrl to use the mouse on it. You can change the key on the Style tab of the Mod Menu page.
+- **Faster aim updates, experimental.** A new setting on the Style tab moves the circle every frame instead of about ten times a second. It is off by default while I test it in more battles.
+- **Fixed:** in modes where your tank respawns or upgrades in place, NGX now checks the new tank and gun again.
+
 ## New in 1.0.0
 
 - **The Esc menu button is off by default.** If you want it, turn on "Button in the battle Esc menu" on the Style tab of the Mod Menu page. If you already had NGX, your own setting stays as it was.
@@ -58,9 +65,31 @@ Pick one on the settings page. Halo is the default.
 ## New in 0.9.0
 
 - **Switch style key.** Bind a key on the NextGen Reticle page of the Mod Menu and each press in battle steps Halo, Bracket, Gauge and back to Halo. It does nothing while you type in chat.
-- **A NextGen Reticle button in the Esc menu.** In battle it opens a small floating panel: style, size, readout, camera aim mark, shot feedback, and the damage number's switch, size and time. Changes apply live and are saved. The panel never takes your controls: it stays where you drag it while you play, and it takes clicks only while the game has the mouse out (hold Ctrl, or have the Esc menu open). Since 1.0.0 the button is off until you turn it on.
+- **A NextGen Reticle button in the Esc menu.** In battle it opens a small floating panel: style, size, readout, camera aim mark, shot feedback, and the damage number's switch, size and time. Changes apply live and are saved. The panel never takes your controls: it stays where you drag it while you play, and it takes clicks only while the game has the mouse out (hold Ctrl, or have the Esc menu open). Since 1.0.0 the button is off until you turn it on, and since 1.1.0 the O key opens the panel instead.
 - **Damage numbers coloured by how the shot rolled**, with size and time settings. See [Every shot answers back](#every-shot-answers-back).
 - **An update notice.** Once per game session, in the garage, NGX reads one small file from this page and shows a plain notice if a newer version is out. It never downloads or installs anything and sends nothing about you. The modpack build has no check.
+
+---
+
+## Special guns
+
+Many newer tanks have a gun that works differently: two barrels, a shot you charge, a gun that heats up, an ability on a key. The game adds its own parts to its crosshair for these, and until 1.1.0 NGX handed the whole crosshair back on them.
+
+Now NGX draws each one itself, in the reticle's own shape language: a crown over the ring, a band, pips and marks that fill, flash and lift away, in the same colours and motion as everything else. They show only your own tank's state, from what the game already tells you.
+
+<table>
+<tr><td width="33%" valign="top"><img src="art/mechanics/twin_gun.webp" alt="FV226 Contradictious twin gun: the round reticle stretches into a wide salvo shape with a times two reload, then shrinks back to a circle for single shots" width="100%"><br><b>Twin gun</b><br><sub>Two barrel marks. The one that fires next is lit, and a salvo bridges them.<br><i>FV226 Contradictious, FV225 Collector, FV224 Chopper, FV230 Canopener, FV229 Contender, FV4025 Contriver, FV227 Conceiver</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/dual_gun.webp" alt="IS-3-II dual gun: a single shot empties one of the two barrel arcs, then a held charge turns the arcs amber and red as the salvo fires" width="100%"><br><b>Dual gun</b><br><sub>Each barrel has its own half of the band. Hold fire and both sweep in to the salvo.<br><i>IS-3-II, IS-2-II, ST-II, Object 703 II, Object 265 II, E 65 Zwilling, Black Prince II, Yong Bing and the other dual-gun tanks</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/dual_accuracy.webp" alt="Type 71 dual accuracy: the shot widens the circle to its heated size, then the crown lights green when the gun is cool and the circle tightens again" width="100%"><br><b>Dual accuracy</b><br><sub>The crown lights when the gun is cool, and marks show how wide it opens once hot.<br><i>Type 71, Type 68, Type 57, Type 63, Kame, Ashigaru, Headshaker and one more</i></sub></td></tr>
+<tr><td width="33%" valign="top"><img src="art/mechanics/charge_shot.webp" alt="Object 432U heat shot: segments over the ring heat up while the bonus climbs to plus 18 percent, then the heated shot fires and the reload starts" width="100%"><br><b>Heat shot</b><br><sub>Three segments heat up. Hold too long and a red fuse burns toward the lock.<br><i>Object 432U</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/chargeable_burst.webp" alt="Black Rock chargeable burst: penetrating hits fill the burst arcs until the reload reads times two, then the burst fires and the arcs empty" width="100%"><br><b>Chargeable burst</b><br><sub>Penetrations arm the burst, then it fires in one go.<br><i>Black Rock</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/low_charge_shot.webp" alt="Gorilla quick shot: during the reload an amber QUICK window opens over the ring, the last two seconds show a red LOCK, and then a quick shot is fired" width="100%"><br><b>Quick shot</b><br><sub>The reload band shows the quick shot window and the lock before the full charge.<br><i>Gorilla</i></sub></td></tr>
+<tr><td width="33%" valign="top"><img src="art/mechanics/battle_fury.webp" alt="T803 battle fury: a hit raises the fury arcs from level 2 to 3, a kill fills them to level 5, then the timer runs out and they fade" width="100%"><br><b>Battle fury</b><br><sub>Hits and kills stack segments, and a timer line shows how long the boost lasts.<br><i>T803</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/stance_dance.webp" alt="CS-67 Szakal Engagement and Turbo: the lit half of the twin arc moves from Engagement to Turbo, then the Engagement ability shows ready, fired and running" width="100%"><br><b>Engagement and Turbo</b><br><sub>Two bars for the two stances, and the stance ability when it is ready.<br><i>CS-67 Szakal</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/accuracy_stacks.webp" alt="Leopard 120 V accuracy stacks: standing still fills the stack segments one by one up to full calibration, and firing spends them all" width="100%"><br><b>Accuracy stacks</b><br><sub>Levels build while you hold still and close into one arc at full calibration.<br><i>Leopard 120 V</i></sub></td></tr>
+<tr><td width="33%" valign="top"><img src="art/mechanics/overheat_stacks.webp" alt="Hirschkaefer preheat: after a short delay an amber arc heats up over the ring and the damage climbs from 310, then firing spends the preheat" width="100%"><br><b>Preheat</b><br><sub>Stopped, the band heats up and the damage bonus counts up beneath the ring.<br><i>Hirschkäfer</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/heating_zones.webp" alt="STK-2 heat zones gun: a shot from a cold gun heats the arc into amber, a second shot pushes it into the red top zone, then it cools back down" width="100%"><br><b>Heat zones</b><br><sub>A thermometer crown: white in the comfort zone, red at the top.<br><i>STK-2</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/shell_calibration.webp" alt="Vz. 63P shell calibration: a penetration arms a damage bonus, a bounce arms a penetration bonus, the bonus shell fires, and a miss gives no bonus" width="100%"><br><b>Shell calibration</b><br><sub>A penetration arms more damage, a bounce arms more penetration.<br><i>Vz. 63P</i></sub></td></tr>
+<tr><td width="33%" valign="top"><img src="art/mechanics/pillbox_siege.webp" alt="Strv 107-12 Pillbox mode: holding the siege key fills an amber arc from Travel to Pillbox, then Pillbox goes to Siege and a tap returns to Travel" width="100%"><br><b>Pillbox mode</b><br><sub>A two-step ladder from travel to siege to pillbox.<br><i>Strv 107-12</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/stationary_reload.webp" alt="AS-XX 40 t stationary reload: the shell pips refill one by one while the tank stands still, then the reload key cuts the sequence short" width="100%"><br><b>Stationary reload</b><br><sub>The gun locks, then the clip refills shell by shell.<br><i>AS-XX 40 t</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/propellant_gun.webp" alt="Fauteur propellant afterburner: the charge arc fills to the limiter mark, overcharges in amber past it, and firing spends the charge" width="100%"><br><b>Propellant afterburner</b><br><sub>Charge up to the limiter, then overcharge past it in amber.<br><i>Fauteur</i></sub></td></tr>
+<tr><td width="33%" valign="top"><img src="art/mechanics/rocket_launcher.webp" alt="Ho-Ri Shugo rocket launcher: the rocket arc empties at launch, refills over the reload and shows loaded again" width="100%"><br><b>Rocket launcher</b><br><sub>A chevron for rocket aim mode, then the launch and the reload.<br><i>Ho-Ri Shugo</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/autoreloader_surge.webp" alt="CAV mod. 71 surge charges: a charge builds and is stored in the arcs, then switching it on turns them amber and spends them shell by shell" width="100%"><br><b>Surge charges</b><br><sub>Charges build and store, then each one speeds up a shell.<br><i>CAV mod. 71</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/combat_throttle.webp" alt="FV4602 Victorious Combat Throttle: switching it on shows an up chevron and a throttle countdown, then the cooldown runs in amber back to ready" width="100%"><br><b>Combat Throttle</b><br><sub>The crown fills as it deploys, drains while it runs, then cools down.<br><i>FV4602 Victorious</i></sub></td></tr>
+<tr><td width="33%" valign="top"><img src="art/mechanics/concentration_mode.webp" alt="XM69 Hacker Gyro-Stabilizer: switched on, the ring thickens and counts down from 10, then it runs out into a 40 second amber cooldown" width="100%"><br><b>Gyro-Stabilizer</b><br><sub>Four ticks snap onto the ring while the stabilizer runs.<br><i>XM69 Hacker</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/overheat_gun.webp" alt="Ares thermal overheat autocannon: holding fire heats the arc toward the warning mark, it turns amber, and then red when the gun overheats and locks" width="100%"><br><b>Overheat autocannon</b><br><sub>A thermometer that climbs while you hold fire, amber past the warning mark.<br><i>Ares 75, Ares 85, Ares 90 and the other Ares tanks</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/extra_shot_clip.webp" alt="AMX 67 Imbattable extra shot cassette: the reload starts with one shell left, that shell is fired during the reload, and the reload runs through the extra time" width="100%"><br><b>Extra shot cassette</b><br><sub>The last shell stays ready while the cassette reloads.<br><i>AMX 67 Imbattable</i></sub></td></tr>
+<tr><td width="33%" valign="top"><img src="art/mechanics/siege_mode.webp" alt="Strv 103B and CS-63 siege mode: an amber arc and suspension marks show the 103B going into and out of siege, then the CS-63 turbine switching on and off" width="100%"><br><b>Siege mode</b><br><sub>Feet plant under the ring as the tank goes into siege, or the turbine spins up.<br><i>Strv 103B, Strv 103-0, Strv S1, UDES 03, CS-63, Huggorm, Kunze Panzer and the other siege-mode tanks</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/autoloader_boost.webp" alt="Autoloader boost: a ring fills around the next shell pip as the boost charges, shows charged, and the charged shell loads" width="100%"><br><b>Autoloader boost</b><br><sub>A ring charges around the loading shell, and breaks if you fire too soon.<br><i>Progetto C50 mod. 66, Progetto CC55 mod. 54, Progetto C45 mod. 71, Rinoceronte, Toro, Bélier, Scarabée</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/power_mode.webp" alt="FV230 Breaker Direct Drive: an amber arc builds over the ring and turns red orange when Direct Drive switches on" width="100%"><br><b>Direct Drive</b><br><sub>The cell fills as you drive, then the drive ramps up in orange.<br><i>FV230 Breaker</i></sub></td></tr>
+<tr><td width="33%" valign="top"><img src="art/mechanics/target_designator.webp" alt="leKpz Borkenkafer Laser Target Designator: the cooldown finishes, a diamond marker arms over the ring, and the next shot marks the target with an LTD countdown" width="100%"><br><b>Laser Target Designator</b><br><sub>It deploys, arms, and the laser mark drops onto the next shot.<br><i>leKpz Borkenkäfer</i></sub></td><td width="33%" valign="top"><img src="art/mechanics/support_weapon.webp" alt="Taschenratte support weapon: the two shell bars over the ring fire shell by shell, go straight into an amber 40 second reload, and show loaded again" width="100%"><br><b>Support weapon</b><br><sub>Two pips for the support shells, fired one by one, with their own reload.<br><i>Taschenratte</i></sub></td></tr>
+</table>
+
+<sub>Every clip is shown on Halo. Bracket and Gauge draw them too.</sub>
 
 ---
 
@@ -137,7 +166,7 @@ NGX adds one page to **Aslain's Mod Menu** (it comes with Aslain's modpack). The
 
 | Tab | What you can change |
 |---|---|
-| **Style** | Halo, Bracket or Gauge. Switch style key. Size from 50 to 200%, line weight, opacity, and a dark edge that keeps the reticle readable against bright sky. The camera aim mark (eight choices), the line to the gun while it turns, the shot line with its length, distance, thickness and opacity, and the button in the Esc menu (off by default). |
+| **Style** | Halo, Bracket or Gauge. Switch style key. Size from 50 to 200%, line weight, opacity, and a dark edge that keeps the reticle readable against bright sky. The camera aim mark (eight choices), the line to the gun while it turns, the shot line with its length, distance, thickness and opacity, the battle panel key (O at first), and faster aim updates (experimental, off by default). |
 | **Readouts** | Colour by penetration. The readout: chance, armor, both or nothing. Reload seconds and their decimals. The fully aimed cue and the seconds to aim. Gauge's hit points arc and distance. |
 | **Colours** | Neutral, penetrates, maybe, no penetration, ricochet, low damage roll, high damage roll. Colours you have not changed follow the game's colour-blind setting. |
 | **Motion** | Full or reduced motion. The ready pulse. Shot feedback: animated, classic or off. The damage number, its size (50 to 300%), how long it stays (1 to 5 seconds), and the roll colour. |
@@ -155,7 +184,7 @@ The switch at the top of the page turns the whole mod off and gives you the game
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenReticle-1.0.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.0.0/NextGenReticle-1.0.0-Setup.exe) and run it.
+2. Download [`NextGenReticle-1.1.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.1.0/NextGenReticle-1.1.0-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 
 The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
@@ -163,7 +192,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenreticle_1.0.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.0.0/vaguedustin.nextgenreticle_1.0.0.wotmod).
+2. Download [`vaguedustin.nextgenreticle_1.1.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.1.0/vaguedustin.nextgenreticle_1.1.0.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
@@ -176,7 +205,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.nextgenreticle_1.0.0.wotmod
+      vaguedustin.nextgenreticle_1.1.0.wotmod
 ```
 
 > [!IMPORTANT]
@@ -199,7 +228,7 @@ Delete the `vaguedustin.nextgenreticle_*.wotmod` file from `mods\<version>\` (an
 A wrong crosshair is worse than the stock one, so NGX hands the game's own crosshair back rather than guess.
 
 - **Artillery.** There is no artillery support: on an SPG NGX stands down for the whole battle, and that is deliberate.
-- **Tanks whose gun adds its own parts to the crosshair** (double-barrelled guns, charged shots and similar). The stock crosshair stays for that battle.
+- **A special gun NGX does not know yet**, such as one added in a later game update. The stock crosshair stays for that battle. Every special gun in World of Tanks 2.4.2.1 has its own reticle (see [Special guns](#special-guns)).
 - **Whenever the game's crosshair would be hidden anyway:** the interface is off, you are in a view other than arcade or sniper, you are dead, or you are watching another tank.
 - **If something it depends on has changed**, after a game update or because of another mod, it stands down for the battle and leaves one line in the game's log saying why.
 
