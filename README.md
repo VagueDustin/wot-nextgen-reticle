@@ -24,6 +24,8 @@ Most popular World of Tanks crosshairs come from the same idea, a decade old: th
 
 NextGen Reticle (NGX for short) is built on the game's modern HTML interface, not Flash. It replaces no game files. The reticle is positioned by the game engine itself, the same way the game places its own marker, so it stays on your gun's aim point.
 
+It is also one mod instead of a whole stack. True circle size, penetration colours, armor and pen chance, reload timer, aim timer, damage numbers, a faster reticle: players collect these one mod at a time. NGX builds them all into one crosshair.
+
 I come from first-person shooters, where the crosshair tells you everything without making you look away. That is the brief here: a clean reticle that carries its information in its own shape, colour and motion, with text kept short and close.
 
 <img src="art/styles.webp" alt="The three styles, Halo, Bracket and Gauge, through one shot: the circle kicks and a gold 362 damage number pops, the reload sweeps back, the colour moves from green through amber to red as the target angles, and a pulse marks the shell being loaded." width="100%">
@@ -184,7 +186,7 @@ The roll colour only appears when the figure really is a plain roll. A kill, spl
 
 ## Settings
 
-NGX adds one page to **Aslain's Mod Menu** (it comes with Aslain's modpack). The settings and the Switch style key need a Mod Menu. The reticle itself works without one, on its defaults.
+NGX adds one page to **Aslain's Mod Menu** (it comes with Aslain's modpack). The settings and the Switch style key need a Mod Menu. Without one, the crosshair runs on VagueDustin's preferred defaults.
 
 - **A live preview.** The real reticle is drawn in the garage while the page is open. Change a setting and it plays a short demo of exactly what that setting affects.
 - **Pictures in the tooltips.** Hover the info icon beside a setting to see what each choice looks like.
