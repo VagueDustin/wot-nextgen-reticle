@@ -211,7 +211,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
-4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the highest-numbered folder; older ones are leftovers from earlier patches.
+4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the folder that matches your game's version, even if there's a higher-numbered one. To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.1`. If that folder isn't there, create it.
 5. Delete any older `vaguedustin.nextgenreticle_*` file from that folder, so two versions don't load together.
 6. Remove any other mod that replaces the crosshair (see [Compatibility](#compatibility)).
 7. Start the game.
@@ -274,7 +274,7 @@ It replaces no game files, and it never writes to your saved game settings.
 ## FAQ
 
 **I still see the game's crosshair.**
-Either you are in a tank it steps aside for (see [When it steps aside](#when-it-steps-aside)), or the file isn't in the folder the running game reads. Check that it's in the highest `mods\<version>\` folder of the install you actually launch. Steam and Wargaming Game Center installs are separate folders.
+Either you are in a tank it steps aside for (see [When it steps aside](#when-it-steps-aside)), or the file isn't in the folder the running game reads. Check that it's in the `mods\<version>\` folder that matches the version in `version.xml`, in the install you actually launch. Steam and Wargaming Game Center installs are separate folders.
 
 **The circle is smaller than the game's.**
 That is on purpose. The game stops shrinking its circle at a minimum size; NGX always draws the true dispersion.
