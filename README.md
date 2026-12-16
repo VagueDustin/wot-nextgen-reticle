@@ -6,13 +6,13 @@
 
 **A modern, animated crosshair that puts everything that decides a shot on the aim point: reload, chance to penetrate, aim state, and how your damage rolled.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.0/NextGenReticle-1.2.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.0/vaguedustin.nextgenreticle_1.2.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.1/NextGenReticle-1.2.1-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.1/vaguedustin.nextgenreticle_1.2.1.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-Version 1.2.0 · World of Tanks 2.4.2.1 · three styles · settings in Aslain's Mod Menu · free
+Version 1.2.1 · World of Tanks 2.4.2.1 · three styles · settings in Aslain's Mod Menu · free
 
-1.2.0 rebuilds faster aim updates: a smooth circle every frame, and your gun can react sooner. Found a problem? Tell me.
+1.2.1 fixes how faster aim updates works: the game's own gun now runs every frame. Found a problem? Tell me.
 
 </div>
 
@@ -42,21 +42,26 @@ Pick one on the settings page. Halo is the default.
 
 ---
 
+## New in 1.2.1
+
+**Faster aim updates works a new way.** In 1.2.0 the circle still stuttered in my own battle. NGX was working out where the gun points next to the game's own calculation. Now it runs the game's real gun every frame instead, so the turret on your screen, the circle and the aim the server gets all move together.
+
+It is still experimental and off by default: turn it on at the Style tab of the Mod Menu page. I have tested it against the game's own gun code, but not yet in a live battle, so tell me how it feels on your tank. With the setting off, nothing changes. If you also run Responsive Reticle, NGX leaves the gun to it.
+
 ## New in 1.2.0
 
-**Faster aim updates, rebuilt.** Still experimental and still off by default: turn it on at the Style tab of the Mod Menu page. With it on:
+**Faster aim updates, rebuilt.** Experimental and off by default. With it on:
 
-- **The circle moves smoothly every frame.** In 1.1.0 it could stutter, because it sometimes jumped further than your turret can turn. Now it continues from the frame before and never outruns the turret.
 - **The server gets your aim point every frame**, where the game sends it up to ten times a second, so your gun can start turning sooner. The server still decides how fast it turns and how it aims.
 - **Firing no longer holds the gun.** The game keeps the gun on your last shot for 0.12 to 0.2 seconds after you fire. NGX lets it follow you right away.
 
-It is not used with the server reticle or in replays. I have tested it against the game's own gun code, but not yet in live battles, so tell me how it feels on your tank.
+It is not used with the server reticle or in replays. The circle could still stutter in this version: see 1.2.1.
 
 ## New in 1.1.0
 
 - **Special guns get their own reticle.** Twin guns like the FV226 Contradictious, the dual guns, and 25 more gun mechanics, from the Victorious's Combat Throttle to the Object 432U's heat shot, siege mode and the autoloader boost. Each has its own animation. See [Special guns](#special-guns). With these, artillery is the only class NGX hands back to the game.
 - **The battle panel opens with a key.** The Esc menu button is gone: it bugged out too often. Press **O** in battle to show or hide the panel, and hold Ctrl to use the mouse on it. You can change the key on the Style tab of the Mod Menu page.
-- **Faster aim updates, experimental.** A new setting on the Style tab moves the circle every frame instead of about ten times a second. It is off by default. Rebuilt in 1.2.0.
+- **Faster aim updates, experimental.** A new setting on the Style tab moves the circle every frame instead of about ten times a second. It is off by default. Rebuilt in 1.2.0 and 1.2.1.
 - **Fixed:** in modes where your tank respawns or upgrades in place, NGX now checks the new tank and gun again.
 
 ## New in 1.0.0
@@ -194,7 +199,7 @@ The switch at the top of the page turns the whole mod off and gives you the game
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenReticle-1.2.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.0/NextGenReticle-1.2.0-Setup.exe) and run it.
+2. Download [`NextGenReticle-1.2.1-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.1/NextGenReticle-1.2.1-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 
 The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
@@ -202,7 +207,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenreticle_1.2.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.0/vaguedustin.nextgenreticle_1.2.0.wotmod).
+2. Download [`vaguedustin.nextgenreticle_1.2.1.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.1/vaguedustin.nextgenreticle_1.2.1.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
@@ -215,7 +220,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.nextgenreticle_1.2.0.wotmod
+      vaguedustin.nextgenreticle_1.2.1.wotmod
 ```
 
 > [!IMPORTANT]
