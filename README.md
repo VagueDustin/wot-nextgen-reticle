@@ -12,7 +12,7 @@
 
 Version 1.3.0 · World of Tanks 2.4.2.1 · three styles · settings in Aslain's Mod Menu · free
 
-1.3.0 makes faster aim updates smooth, siege mode tanks included. Found a problem? Tell me.
+1.3.0 makes faster aim updates smooth, siege mode tanks included, and turns it on by default. Found a problem? Tell me.
 
 </div>
 
@@ -44,13 +44,13 @@ Pick one on the settings page. Halo is the default.
 
 ## New in 1.3.0
 
-**Faster aim updates is smooth now.** It is still experimental and off by default: turn it on at the Style tab of the Mod Menu page. I tuned it in my own live battles, the last two on the Strv 103-0 and the TVP T 50/51.
+**Faster aim updates is smooth now, and on by default.** The turret on your screen, the circle and the aim the server gets all move every frame, where the game moves them about ten times a second. If you already set up NGX 1.1.0 or later with a Mod Menu, your saved setting stays as it was, so turn it on at the Style tab. I tuned it in my own live battles, the last two on the Strv 103-0 and the TVP T 50/51.
 
 - **The circle sits exactly where the gun points.** It is drawn right after the gun moves each frame, on the game's own marker. Before, it could trail a frame behind and show as two or more circles while you moved the mouse.
 - **Siege mode tanks with a fixed gun** (Strv 103B, Strv 103-0, Strv S1, UDES 03 and others): the circle no longer moves in steps while the hull turns or drives.
 - **The installer picks the right folder.** It now installs into the mods folder for the version your game is on, not the highest-numbered one. Some tools create the next version's folder early, and the mod then landed where the game did not look.
 
-With the setting off, the reticle works as before. If you still see the circle double or stutter, tell me your tank.
+You can turn it off on the same tab, and the reticle then works as before. If you still see the circle double or stutter, tell me your tank.
 
 ## New in 1.2.1
 
@@ -60,7 +60,7 @@ If you also run Responsive Reticle, NGX leaves the gun to it. The circle could s
 
 ## New in 1.2.0
 
-**Faster aim updates, rebuilt.** Experimental and off by default. With it on:
+**Faster aim updates, rebuilt.** Off by default in this version. With it on:
 
 - **The server gets your aim point every frame**, where the game sends it up to ten times a second, so your gun can start turning sooner. The server still decides how fast it turns and how it aims.
 - **Firing no longer holds the gun.** The game keeps the gun on your last shot for 0.12 to 0.2 seconds after you fire. NGX lets it follow you right away.
@@ -71,7 +71,7 @@ It is not used with the server reticle or in replays. The circle could still stu
 
 - **Special guns get their own reticle.** Twin guns like the FV226 Contradictious, the dual guns, and 25 more gun mechanics, from the Victorious's Combat Throttle to the Object 432U's heat shot, siege mode and the autoloader boost. Each has its own animation. See [Special guns](#special-guns). With these, artillery is the only class NGX hands back to the game.
 - **The battle panel opens with a key.** The Esc menu button is gone: it bugged out too often. Press **O** in battle to show or hide the panel, and hold Ctrl to use the mouse on it. You can change the key on the Style tab of the Mod Menu page.
-- **Faster aim updates, experimental.** A new setting on the Style tab moves the circle every frame instead of about ten times a second. It is off by default. Rebuilt since: see 1.3.0.
+- **Faster aim updates, experimental.** A new setting on the Style tab moves the circle every frame instead of about ten times a second. It was off by default then. Rebuilt since: see 1.3.0.
 - **Fixed:** in modes where your tank respawns or upgrades in place, NGX now checks the new tank and gun again.
 
 ## New in 1.0.0
@@ -191,7 +191,7 @@ NGX adds one page to **Aslain's Mod Menu** (it comes with Aslain's modpack). The
 
 | Tab | What you can change |
 |---|---|
-| **Style** | Halo, Bracket or Gauge. Switch style key. Size from 50 to 200%, line weight, opacity, and a dark edge that keeps the reticle readable against bright sky. The camera aim mark (eight choices), the line to the gun while it turns, the shot line with its length, distance, thickness and opacity, the battle panel key (O at first), and faster aim updates (experimental, off by default). |
+| **Style** | Halo, Bracket or Gauge. Switch style key. Size from 50 to 200%, line weight, opacity, and a dark edge that keeps the reticle readable against bright sky. The camera aim mark (eight choices), the line to the gun while it turns, the shot line with its length, distance, thickness and opacity, the battle panel key (O at first), and faster aim updates (on by default). |
 | **Readouts** | Colour by penetration. The readout: chance, armor, both or nothing. Reload seconds and their decimals. The fully aimed cue and the seconds to aim. Gauge's hit points arc and distance. |
 | **Colours** | Neutral, penetrates, maybe, no penetration, ricochet, low damage roll, high damage roll. Colours you have not changed follow the game's colour-blind setting. |
 | **Motion** | Full or reduced motion. The ready pulse. Shot feedback: animated, classic or off. The damage number, its size (50 to 300%), how long it stays (1 to 5 seconds), and the roll colour. |
@@ -261,7 +261,7 @@ A wrong crosshair is worse than the stock one, so NGX hands the game's own cross
 
 NGX shows you your own gun, your own tank, and what the game's own shot check already works out for the spot under your gun. Nothing else.
 
-It only shows things, with one exception you have to turn on yourself: faster aim updates sends the game server your own aim point more often and drops the short hold after each shot. It never moves your aim for you, and turret speed, dispersion and aim time stay the server's.
+It only shows things, with one exception you can turn off: faster aim updates, on by default, sends the game server your own aim point more often and drops the short hold after each shot. It never moves your aim for you, and turret speed, dispersion and aim time stay the server's.
 
 - No lead calculation and no aim assistance.
 - No enemy reload timers.
