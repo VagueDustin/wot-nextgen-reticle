@@ -6,13 +6,13 @@
 
 **A modern, animated crosshair that puts everything that decides a shot on the aim point: reload, chance to penetrate, aim state, and how your damage rolled.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.1.0/NextGenReticle-1.1.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.1.0/vaguedustin.nextgenreticle_1.1.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.0/NextGenReticle-1.2.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.0/vaguedustin.nextgenreticle_1.2.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-Version 1.1.0 · World of Tanks 2.4.2.1 · three styles · settings in Aslain's Mod Menu · free
+Version 1.2.0 · World of Tanks 2.4.2.1 · three styles · settings in Aslain's Mod Menu · free
 
-1.1.0 brings special guns: twin guns, double-barrelled guns and 25 more gun mechanics get their own reticle. Found a problem? Tell me.
+1.2.0 rebuilds faster aim updates: a smooth circle every frame, and your gun can react sooner. Found a problem? Tell me.
 
 </div>
 
@@ -42,11 +42,21 @@ Pick one on the settings page. Halo is the default.
 
 ---
 
+## New in 1.2.0
+
+**Faster aim updates, rebuilt.** Still experimental and still off by default: turn it on at the Style tab of the Mod Menu page. With it on:
+
+- **The circle moves smoothly every frame.** In 1.1.0 it could stutter, because it sometimes jumped further than your turret can turn. Now it continues from the frame before and never outruns the turret.
+- **The server gets your aim point every frame**, where the game sends it up to ten times a second, so your gun can start turning sooner. The server still decides how fast it turns and how it aims.
+- **Firing no longer holds the gun.** The game keeps the gun on your last shot for 0.12 to 0.2 seconds after you fire. NGX lets it follow you right away.
+
+It is not used with the server reticle or in replays. I have tested it against the game's own gun code, but not yet in live battles, so tell me how it feels on your tank.
+
 ## New in 1.1.0
 
 - **Special guns get their own reticle.** Twin guns like the FV226 Contradictious, the dual guns, and 25 more gun mechanics, from the Victorious's Combat Throttle to the Object 432U's heat shot, siege mode and the autoloader boost. Each has its own animation. See [Special guns](#special-guns). With these, artillery is the only class NGX hands back to the game.
 - **The battle panel opens with a key.** The Esc menu button is gone: it bugged out too often. Press **O** in battle to show or hide the panel, and hold Ctrl to use the mouse on it. You can change the key on the Style tab of the Mod Menu page.
-- **Faster aim updates, experimental.** A new setting on the Style tab moves the circle every frame instead of about ten times a second. It is off by default while I test it in more battles.
+- **Faster aim updates, experimental.** A new setting on the Style tab moves the circle every frame instead of about ten times a second. It is off by default. Rebuilt in 1.2.0.
 - **Fixed:** in modes where your tank respawns or upgrades in place, NGX now checks the new tank and gun again.
 
 ## New in 1.0.0
@@ -184,7 +194,7 @@ The switch at the top of the page turns the whole mod off and gives you the game
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenReticle-1.1.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.1.0/NextGenReticle-1.1.0-Setup.exe) and run it.
+2. Download [`NextGenReticle-1.2.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.0/NextGenReticle-1.2.0-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 
 The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
@@ -192,7 +202,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenreticle_1.1.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.1.0/vaguedustin.nextgenreticle_1.1.0.wotmod).
+2. Download [`vaguedustin.nextgenreticle_1.2.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.2.0/vaguedustin.nextgenreticle_1.2.0.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
@@ -205,7 +215,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 World of Tanks\na\
   mods\
     2.4.2.1\
-      vaguedustin.nextgenreticle_1.1.0.wotmod
+      vaguedustin.nextgenreticle_1.2.0.wotmod
 ```
 
 > [!IMPORTANT]
@@ -236,11 +246,13 @@ A wrong crosshair is worse than the stock one, so NGX hands the game's own cross
 
 NGX shows you your own gun, your own tank, and what the game's own shot check already works out for the spot under your gun. Nothing else.
 
+It only shows things, with one exception you have to turn on yourself: faster aim updates sends the game server your own aim point more often and drops the short hold after each shot. It never moves your aim for you, and turret speed, dispersion and aim time stay the server's.
+
 - No lead calculation and no aim assistance.
 - No enemy reload timers.
 - No enemy aim points.
 - No changes to the armor overlay (the Armor Flashlight).
-- No telemetry. The only network access is the update notice described above, which reads one small file and sends nothing about you.
+- No telemetry. The only outside network access is the update notice described above, which reads one small file and sends nothing about you.
 
 It replaces no game files, and it never writes to your saved game settings.
 
