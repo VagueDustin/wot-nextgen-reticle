@@ -6,11 +6,11 @@
 
 **A modern, animated crosshair that puts everything that decides a shot where you are already looking: the reload, the chance to penetrate, whether you are fully aimed, and how well your damage rolled.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.0/NextGenReticle-1.3.0-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.0/vaguedustin.nextgenreticle_1.3.0.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.1/NextGenReticle-1.3.1-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.1/vaguedustin.nextgenreticle_1.3.1.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-Version 1.3.0 · World of Tanks 2.4.2.1 · settings in Aslain's Mod Menu · free
+Version 1.3.1 · World of Tanks 2.4.2.2 · settings in Aslain's Mod Menu · free
 
 Found a problem? Tell me.
 
@@ -41,6 +41,7 @@ It is also one mod instead of a whole stack. True circle size, penetration colou
 
 ## New in 1.3
 
+- **1.3.1:** updated for World of Tanks 2.4.2.2.
 - **Faster aim updates is smooth now, and on by default.** The turret on your screen, the circle and the aim the server gets all move every frame, where the game moves them about ten times a second. I tuned it in my own live battles, the last two on the Strv 103-0 and the TVP T 50/51.
 - **The circle sits exactly where the gun points.** It is drawn right after the gun moves each frame, on the game's own marker. Before, it could trail a frame behind and show as two or more circles while you moved the mouse.
 - **Siege mode tanks with a fixed gun** (Strv 103B, Strv 103-0, Strv S1, UDES 03 and others): the circle no longer moves in steps while the hull turns or drives.
@@ -234,7 +235,7 @@ Every colour has its own picker. The ones you have not changed follow the game's
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenReticle-1.3.0-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.0/NextGenReticle-1.3.0-Setup.exe) and run it.
+2. Download [`NextGenReticle-1.3.1-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.1/NextGenReticle-1.3.1-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 
 The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
@@ -242,11 +243,11 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenreticle_1.3.0.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.0/vaguedustin.nextgenreticle_1.3.0.wotmod).
+2. Download [`vaguedustin.nextgenreticle_1.3.1.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.1/vaguedustin.nextgenreticle_1.3.1.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
-4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.1\`. Use the folder that matches your game's version, even if there's a higher-numbered one. To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.1`. If that folder isn't there, create it.
+4. Copy the file into `mods\<game version>\`, for example `mods\2.4.2.2\`. Use the folder that matches your game's version, even if there's a higher-numbered one. To check the version, open `version.xml`, next to the `mods` folder, and look for the line like `v.2.4.2.2`. If that folder isn't there, create it.
 5. Delete any older `vaguedustin.nextgenreticle_*` file from that folder, so two versions don't load together.
 6. Remove any other mod that replaces the crosshair (see [Compatibility](#compatibility)).
 7. Start the game.
@@ -254,8 +255,8 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 ```
 World of Tanks\na\
   mods\
-    2.4.2.1\
-      vaguedustin.nextgenreticle_1.3.0.wotmod
+    2.4.2.2\
+      vaguedustin.nextgenreticle_1.3.1.wotmod
 ```
 
 > [!IMPORTANT]
@@ -282,7 +283,7 @@ Delete the `vaguedustin.nextgenreticle_*.wotmod` file from `mods\<version>\` (an
 A wrong crosshair is worse than the stock one, so NGX hands the game's own crosshair back rather than guess.
 
 - **Artillery.** There is no artillery support: on an SPG NGX stands down for the whole battle, and that is deliberate.
-- **A special gun NGX does not know yet**, such as one added in a later game update. The stock crosshair stays for that battle. Every special gun in World of Tanks 2.4.2.1 has its own reticle (see [Special guns](#special-guns)).
+- **A special gun NGX does not know yet**, such as one added in a later game update. The stock crosshair stays for that battle. Every special gun in World of Tanks 2.4.2.2 has its own reticle (see [Special guns](#special-guns)).
 - **Whenever the game's crosshair would be hidden anyway:** the interface is off, you are in a view other than arcade or sniper, you are dead, or you are watching another tank.
 - **If something it depends on has changed**, after a game update or because of another mod, it stands down for the battle and leaves one line in the game's log saying why.
 
@@ -304,7 +305,7 @@ It replaces no game files, and it never writes to your saved game settings.
 
 ## Compatibility
 
-- **Game version:** World of Tanks 2.4.2.1 (NA client tested). Other regions and Lesta are not tested.
+- **Game version:** World of Tanks 2.4.2.2 (NA client tested). Other regions and Lesta are not tested.
 - **Other crosshair mods:** it cannot run alongside a mod that replaces the crosshair itself (the classic Flash crosshair packs). Remove those first.
 - **Mods that add to the battle interface without replacing the crosshair** are fine. Its shot feedback is built to work on top of another mod's hook (such as In-Battle Statistics); I have not verified that in game.
 - **Mod Menu:** optional for the reticle, needed for the settings page, its preview, its tooltip pictures and the Switch style key. Aslain's Mod Menu is the one I build for.
