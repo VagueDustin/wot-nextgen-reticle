@@ -188,7 +188,7 @@ Many newer tanks have a gun that works differently: two barrels, a shot you char
 
 ## Settings
 
-A page in Aslain's Mod Menu (it comes with Aslain's modpack), under NextGen Reticle. The real reticle is drawn in the garage while the page is open: change a setting and it plays a short demo of exactly what that setting affects, and the info icon beside a setting shows what each choice looks like. Everything but the main switch applies at once, also in the middle of a battle. Without a Mod Menu the crosshair still works, with the defaults below.
+A page in [Aslain's Mod Menu](https://github.com/Aslain/modmenu/releases/latest), under NextGen Reticle. The real reticle is drawn in the garage while the page is open: change a setting and it plays a short demo of exactly what that setting affects, and the info icon beside a setting shows what each choice looks like. Everything but the main switch applies at once, also in the middle of a battle. Without a Mod Menu the crosshair still works, with the defaults below.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
@@ -308,7 +308,7 @@ It replaces no game files, and it never writes to your saved game settings.
 - **Game version:** World of Tanks 2.4.2.2 (NA client tested). Other regions and Lesta are not tested.
 - **Other crosshair mods:** it cannot run alongside a mod that replaces the crosshair itself (the classic Flash crosshair packs). Remove those first.
 - **Mods that add to the battle interface without replacing the crosshair** are fine. Its shot feedback is built to work on top of another mod's hook (such as In-Battle Statistics); I have not verified that in game.
-- **Mod Menu:** optional for the reticle, needed for the settings page, its preview, its tooltip pictures and the Switch style key. Aslain's Mod Menu is the one I build for.
+- **Mod Menu:** optional for the reticle, needed for the settings page, its preview, its tooltip pictures and the Switch style key. Aslain's Mod Menu is the one I build for. You do not need Aslain's modpack for it: [download the menu](https://github.com/Aslain/modmenu/releases/latest) and the [OpenWG Gameface](https://gitlab.com/openwg/wot.gameface/-/releases) loader it runs on, and put both `.wotmod` files in your `mods/<game version>` folder. If you use his modpack, you may already have both.
 - **Needs nothing else.** No other mod or library has to be installed.
 
 ## Tested
