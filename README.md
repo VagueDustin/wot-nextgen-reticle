@@ -6,11 +6,11 @@
 
 **A modern, animated crosshair that puts everything that decides a shot where you are already looking: the reload, the chance to penetrate, whether you are fully aimed, and how well your damage rolled.**
 
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.1/NextGenReticle-1.3.1-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
-<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.1/vaguedustin.nextgenreticle_1.3.1.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.2/NextGenReticle-1.3.2-Setup.exe"><img src="art/badges/download.svg" alt="Download the Windows installer"></a>
+<a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.2/vaguedustin.nextgenreticle_1.3.2.wotmod"><img src="art/badges/download-wotmod.svg" alt="Download the .wotmod file for a manual install"></a>
 <a href="https://github.com/VagueDustin/wot-nextgen-reticle/releases"><img src="art/badges/releases.svg" alt="All release files"></a>
 
-Version 1.3.1 · World of Tanks 2.4.2.2 · settings in Aslain's Mod Menu · free
+Version 1.3.2 · World of Tanks 2.4.2.2 · settings in Aslain's Mod Menu · free
 
 Found a problem? Tell me.
 
@@ -37,27 +37,27 @@ NextGen Reticle (NGX for short) takes the crosshair's place instead. It is built
 </tr>
 </table>
 
-It is also one mod instead of a whole stack. True circle size, penetration colours, armor and pen chance, reload timer, aim timer, damage numbers, a faster reticle: players collect these one mod at a time. NGX builds them all into one crosshair.
+It is also one mod instead of a whole stack. True circle size, penetration colours, armor and pen chance, reload timer, aim timer, damage numbers: players collect these one mod at a time. NGX builds them all into one crosshair.
 
-## New in 1.3
+## New in 1.3.2
 
-- **1.3.1:** updated for World of Tanks 2.4.2.2.
-- **Faster aim updates is smooth now, and on by default.** The turret on your screen, the circle and the aim the server gets all move every frame, where the game moves them about ten times a second. I tuned it in my own live battles, the last two on the Strv 103-0 and the TVP T 50/51.
-- **The circle sits exactly where the gun points.** It is drawn right after the gun moves each frame, on the game's own marker. Before, it could trail a frame behind and show as two or more circles while you moved the mouse.
-- **Siege mode tanks with a fixed gun** (Strv 103B, Strv 103-0, Strv S1, UDES 03 and others): the circle no longer moves in steps while the hull turns or drives.
-- **The installer picks the right folder.** It now installs into the mods folder for the version your game is on, not the highest-numbered one. Some tools create the next version's folder early, and the mod then landed where the game did not look.
-
-> [!NOTE]
-> If you already set up NGX 1.1.0 or later with a Mod Menu, your saved setting stays as it was, so turn on "Faster aim updates" at the Style tab. You can turn it off there too, and the reticle then works as before. If you still see the circle double or stutter, tell me your tank.
+- **No red flash when you are hit.** The screen no longer flashes red when an enemy hits your tank. On by default, with a switch on the Motion tab of the settings page.
+- **Removed: Faster aim updates.** The circle follows the game's own gun marker again. If you want it to follow your mouse every frame, I recommend [Responsive Reticle](https://wgmods.net/7413/) by Pruszko. I tested the two together in my own battles and they felt great.
 
 <details>
 <summary>Earlier versions</summary>
+
+#### New in 1.3
+
+- **1.3.1:** updated for World of Tanks 2.4.2.2.
+- **Faster aim updates, reworked and on by default.** The turret on your screen, the circle and the aim the server gets all moved every frame. Removed in 1.3.2.
+- **The installer picks the right folder.** It now installs into the mods folder for the version your game is on, not the highest-numbered one. Some tools create the next version's folder early, and the mod then landed where the game did not look.
 
 #### New in 1.2.1
 
 **Faster aim updates works a new way.** In 1.2.0 the circle still stuttered in my own battle. NGX was working out where the gun points next to the game's own calculation. Now it runs the game's real gun every frame instead, so the turret on your screen, the circle and the aim the server gets all move together.
 
-If you also run Responsive Reticle, NGX leaves the gun to it. The circle could still show double in this version, and it moved in steps on siege mode tanks with a fixed gun: see 1.3.0.
+If you also run Responsive Reticle, NGX leaves the gun to it. The circle could still show double in this version, and it moved in steps on siege mode tanks with a fixed gun. Removed in 1.3.2.
 
 #### New in 1.2.0
 
@@ -66,13 +66,13 @@ If you also run Responsive Reticle, NGX leaves the gun to it. The circle could s
 - **The server gets your aim point every frame**, where the game sends it up to ten times a second, so your gun can start turning sooner. The server still decides how fast it turns and how it aims.
 - **Firing no longer holds the gun.** The game keeps the gun on your last shot for 0.12 to 0.2 seconds after you fire. NGX lets it follow you right away.
 
-It is not used with the server reticle or in replays. The circle could still stutter in this version: see 1.3.0.
+It is not used with the server reticle or in replays. The circle could still stutter in this version. Removed in 1.3.2.
 
 #### New in 1.1.0
 
 - **Special guns get their own reticle.** Twin guns like the FV226 Contradictious, the dual guns, and 25 more gun mechanics, from the Victorious's Combat Throttle to the Object 432U's heat shot, siege mode and the autoloader boost. Each has its own animation. See [Special guns](#special-guns). With these, artillery is the only class NGX hands back to the game.
 - **The battle panel opens with a key.** The Esc menu button is gone: it bugged out too often. Press **O** in battle to show or hide the panel, and hold Ctrl to use the mouse on it. You can change the key on the Style tab of the Mod Menu page.
-- **Faster aim updates, experimental.** A new setting on the Style tab moves the circle every frame instead of about ten times a second. It was off by default then. Rebuilt since: see 1.3.0.
+- **Faster aim updates, experimental.** A new setting on the Style tab moves the circle every frame instead of about ten times a second. It was off by default then. Removed in 1.3.2.
 - **Fixed:** in modes where your tank respawns or upgrades in place, NGX now checks the new tank and gun again.
 
 #### New in 1.0.0
@@ -201,7 +201,6 @@ A page in [Aslain's Mod Menu](https://github.com/Aslain/modmenu/releases/latest)
 | Dark edge | on | A dark outline under every line and text, so it reads on any background. |
 | Camera aim mark | cross | Cross, dot, cross and dot, circle, chevron, corners, T shape, or off. |
 | Line to the gun while it turns | off | A faint line from the camera aim mark to the circle. |
-| Faster aim updates | on | The gun and the circle move every frame. Not used with the server reticle or in replays. |
 | Shot line | off | With its own length, distance, thickness and opacity. |
 | Battle panel key | O | Shows or hides the battle panel. |
 | Colour by penetration | on | Off: the reticle stays neutral. |
@@ -211,6 +210,7 @@ A page in [Aslain's Mod Menu](https://github.com/Aslain/modmenu/releases/latest)
 | Seconds to aim, hit points arc, distance | on | Gauge only. |
 | Seven colours | see below | Neutral, penetrates, maybe, no penetration, ricochet, low and high damage roll. |
 | Motion | full | Reduced keeps the crosshair still: no turning, no pulse, no moving text. |
+| No red flash when you are hit | on | The screen does not flash red when an enemy hits your tank. |
 | Ready pulse | on | The ring that flashes out when the shell is in. |
 | Shot feedback | animated | Or classic, a small hit marker, or off. |
 | Damage number | on | 50% to 300% in size, 1 to 5 seconds on screen (2.5 at first). |
@@ -235,7 +235,7 @@ Every colour has its own picker. The ones you have not changed follow the game's
 **The installer (one click).**
 
 1. Close the game.
-2. Download [`NextGenReticle-1.3.1-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.1/NextGenReticle-1.3.1-Setup.exe) and run it.
+2. Download [`NextGenReticle-1.3.2-Setup.exe`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.2/NextGenReticle-1.3.2-Setup.exe) and run it.
 3. It finds your game, removes older copies of the mod, and, when Aslain's modpack is installed, also copies the mod into Aslain's `Aslain_custom_mods` folder so a clean install does not wipe it.
 
 The installer is unsigned, so Windows SmartScreen asks once: click "More info", then "Run anyway".
@@ -243,7 +243,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 **Or by hand.**
 
 1. Close the game.
-2. Download [`vaguedustin.nextgenreticle_1.3.1.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.1/vaguedustin.nextgenreticle_1.3.1.wotmod).
+2. Download [`vaguedustin.nextgenreticle_1.3.2.wotmod`](https://github.com/VagueDustin/wot-nextgen-reticle/releases/download/v1.3.2/vaguedustin.nextgenreticle_1.3.2.wotmod).
 3. Find your game folder:
    - **Steam:** `C:\Program Files (x86)\Steam\steamapps\common\World of Tanks\na` (or `eu`, `asia`)
    - **Wargaming Game Center:** usually `C:\Games\World_of_Tanks_NA` (or `_EU`, `_ASIA`)
@@ -256,7 +256,7 @@ The installer is unsigned, so Windows SmartScreen asks once: click "More info", 
 World of Tanks\na\
   mods\
     2.4.2.2\
-      vaguedustin.nextgenreticle_1.3.1.wotmod
+      vaguedustin.nextgenreticle_1.3.2.wotmod
 ```
 
 > [!IMPORTANT]
@@ -291,7 +291,7 @@ A wrong crosshair is worse than the stock one, so NGX hands the game's own cross
 
 NGX shows you your own gun, your own tank, and what the game's own shot check already works out for the spot under your gun. Nothing else.
 
-It only shows things, with one exception you can turn off: faster aim updates, on by default, sends the game server your own aim point more often and drops the short hold after each shot. It never moves your aim for you, and turret speed, dispersion and aim time stay the server's.
+It only changes what you see. Your gun, your aim and everything the game sends to the server stay the game's own.
 
 - No lead calculation and no aim assistance.
 - No enemy reload timers.
@@ -307,19 +307,23 @@ It replaces no game files, and it never writes to your saved game settings.
 
 - **Game version:** World of Tanks 2.4.2.2 (NA client tested). Other regions and Lesta are not tested.
 - **Other crosshair mods:** it cannot run alongside a mod that replaces the crosshair itself (the classic Flash crosshair packs). Remove those first.
+- **[Responsive Reticle](https://wgmods.net/7413/)** by Pruszko is the one I recommend with NGX: it makes the circle follow your mouse every frame. Turn off "Use server aim" in the game settings for it to work. It is a separate mod, so download it from its own page.
 - **Mods that add to the battle interface without replacing the crosshair** are fine. Its shot feedback is built to work on top of another mod's hook (such as In-Battle Statistics); I have not verified that in game.
 - **Mod Menu:** optional for the reticle, needed for the settings page, its preview, its tooltip pictures and the Switch style key. Aslain's Mod Menu is the one I build for. You do not need Aslain's modpack for it: [download the menu](https://github.com/Aslain/modmenu/releases/latest) and the [OpenWG Gameface](https://gitlab.com/openwg/wot.gameface/-/releases) loader it runs on, and put both `.wotmod` files in your `mods/<game version>` folder. If you use his modpack, you may already have both.
 - **Needs nothing else.** No other mod or library has to be installed.
 
 ## Tested
 
-- **Played in my own live battles** on the NA client: the crosshair itself, the battle panel and faster aim updates, with a turret and with a fixed siege mode gun.
+- **Played in my own live battles** on the NA client: the crosshair itself and the battle panel, with a turret and with a fixed siege mode gun.
 - **Covered by my offline tests and a few replays, mostly not yet seen in a live battle of mine:** the [special guns](#special-guns). If one looks wrong on your tank, tell me which tank it is.
 - **Not in it, on purpose:** artillery, where the game's own crosshair stays.
 
 The tank on this page is mine, in my own screenshot. The numbers on it are examples, not that tank's real armor.
 
 ## FAQ
+
+**Can I stop the camera from shaking too?**
+Yes, without a mod. In the game's settings, on the General tab, turn off "Enable dynamic camera". That covers the shake when you fire or get hit, and the sway while you drive.
 
 **I still see the game's crosshair.**
 Either you are in a tank it steps aside for (see [When it steps aside](#when-it-steps-aside)), or the file isn't in the folder the running game reads. Check that it's in the `mods\<version>\` folder that matches the version in `version.xml`, in the install you actually launch. Steam and Wargaming Game Center installs are separate folders.
